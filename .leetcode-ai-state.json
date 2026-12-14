@@ -1,6 +1,6 @@
 {
-  "last_scan_date": "2026-12-13",
-  "scanned_folders": ["2026/11", "2026/10", "2026/09", "2026/08", "2026/07"],
+  "last_scan_date": "2026-12-14",
+  "scanned_folders": ["2026/12", "2026/11", "2026/10", "2026/09", "2026/08", "2026/07", "2026/06"],
   "files_updated": 0,
-  "notes": "Scanned 24 files from Nov, Oct, Sep, Aug, Jul 2026. All Reasoning and Complexity sections were already filled by sync.py. No blanks found requiring AI analysis."
+  "notes": "Scanned 2026/06 (42 files) on 2026-12-14. All Reasoning and Complexity sections were already filled by sync.py. No blanks found requiring AI analysis. Total folders scanned: 7 months (Jun-Dec 2026)."
 }
